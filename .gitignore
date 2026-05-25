@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.tox/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+build/
+dist/
+
+# C++ / CMake
+cpp/build/
+cpp/_skbuild/
+*.o
+*.a
+*.dylib
+
+# Results
+results/*.db
+results/*.db-*
+results/*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
